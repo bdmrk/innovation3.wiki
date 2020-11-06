@@ -9,9 +9,16 @@
 * Merging
 * Fixed Row, Column
 * Column hide
+* Drag & Drop
+* Group
 
 
 ## Ideology:
 * Simple
 * Lightweight
 * Developer Friendly
+
+
+## Challenges:
+* How to find out the changes in table
+* How to handle lots of data so that table still remains lightweight
