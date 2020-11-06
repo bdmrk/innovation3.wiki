@@ -8,6 +8,7 @@
 * Exporting as CSV, Excel, etc.
 * Merging
 * Fixed Row, Column
+* Column hide
 
 
 ## Ideology:
